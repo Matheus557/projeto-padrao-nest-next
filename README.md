@@ -83,9 +83,6 @@ GET /users/:id
 POST /users
 PATCH /users/:id
 DELETE /users/:id
-
-## Segurança
-- JWT em HttpOnly Cookie `Authentication`
 - Helmet
 - CORS habilitado
 - Rate limit em `/auth/login`
